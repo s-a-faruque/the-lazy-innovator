@@ -5,10 +5,15 @@ import logoImg from '../assets/logo.jpeg';
 const { class: className } = Astro.props;
 ---
 
-<Image 
-  src={logoImg} 
-  alt="Your Brand Name" 
-  class={className}
-  loading="eager" 
-/>
+<span class:list={['inline-flex items-center gap-2', className]}>
+  <Image
+    src={logoImg}
+    alt=""
+    class="h-10 w-10 rounded-lg object-contain"
+    loading="eager"
+  />
+  <span class="font-bold text-neutral-900 dark:text-neutral-100">
+    The Lazy Innovator
+  </span>
+</span>
 

@@ -7,12 +7,12 @@ import type { Copy } from './index';
 export const fr: Copy = {
   site: {
     description:
-      'ScrewFast propose des outils matériels de premier ordre et des services de construction experts pour répondre à tous vos besoins de projet. Explorez notre offre et contactez notre équipe commerciale pour une qualité et une fiabilité supérieures.',
+      'The Lazy Innovator partage des idées pratiques, des outils et des conseils pour travailler plus intelligemment et mieux construire.',
     descriptionShort:
-      'ScrewFast propose des outils matériels de premier ordre et des services de construction experts pour répondre à tous vos besoins de projet.',
-    ogTitle: 'ScrewFast : Outils matériels et services de construction',
+      'Des idées pratiques et des méthodes plus simples.',
+    ogTitle: 'The Lazy Innovator',
     ogDescription:
-      "Équipez vos projets avec les outils matériels de haute qualité et les services de construction experts de ScrewFast. Plébiscité par les leaders de l'industrie, ScrewFast allie simplicité, accessibilité et fiabilité. Découvrez la différence avec une conception centrée sur l'utilisateur et des outils de pointe. Commencez à explorer dès maintenant !",
+      'Découvrez des idées pratiques, des outils utiles et des méthodes plus simples pour travailler avec The Lazy Innovator.',
   },
 
   layout: {

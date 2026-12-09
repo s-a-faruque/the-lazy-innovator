@@ -1,12 +1,12 @@
 import ogImageSrc from '@images/social.png';
 
 export const SITE = {
-  title: 'with The Lazy Innovator',
+  title: 'The Lazy Innovator',
   tagline: 'Top-quality Hardware Tools',
   description:
-    'ScrewFast offers top-tier hardware tools and expert construction services to meet all your project needs. Start exploring and contact our sales team for superior quality and reliability.',
+    'The Lazy Innovator shares practical ideas, tools, and insights to help you work smarter and build better.',
   description_short:
-    'ScrewFast offers top-tier hardware tools and expert construction services to meet all your project needs.',
+    'Practical ideas and smarter ways to work.',
   url: 'https://screwfast.uk',
   author: 'Emil Gulamov',
 };
